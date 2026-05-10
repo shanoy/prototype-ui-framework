@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+        "target": "es6", // Kompilovať do modernejšej verzie JavaScriptu
+        "module": "es2015", // Používať moderný modulárny systém
+        "rootDir": "./src", // Zdrojové súbory budú v priečinku 'src'
+        "sourceMap": true, // Generovať source mapy pre ľahší debugging
+        "moduleResolution": "node",
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "strict": true,
+        "skipLibCheck": true,
+        "jsx": "react-jsx",
+        "jsxImportSource": "."
+    }
+}
